@@ -1,0 +1,10 @@
+# Analysis scripts (run on any machine)
+numpy
+matplotlib
+
+# Raspberry Pi harness (benchmarks/pi-linux), install on the Pis
+# liboqs-python is installed from source against liboqs 0.16.0 (see benchmarks/pi-linux/README.md)
+cryptography==50.0.2
+
+# Serial capture for the microcontrollers (benchmarks/mcu_capture.py)
+pyserial

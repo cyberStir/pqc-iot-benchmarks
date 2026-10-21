@@ -1,0 +1,48 @@
+{
+  "device": "pi-zero-2w",
+  "finished_utc": "2026-10-15T11:12:29+00:00",
+  "args": {
+    "device": "pi-zero-2w",
+    "trials": 1000,
+    "max_seconds": 60.0,
+    "out_dir": "/home/pi0/pqc/results_v3"
+  },
+  "hostname": "SBpi0",
+  "kernel": "6.18.50+rpt-rpi-v8",
+  "platform": "Linux-6.18.50+rpt-rpi-v8-aarch64-with-glibc2.41",
+  "machine": "aarch64",
+  "python": "3.13.5",
+  "os_release": [
+    "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"",
+    "NAME=\"Debian GNU/Linux\"",
+    "VERSION_ID=\"13\""
+  ],
+  "cpuinfo": {
+    "Features": "fp asimd evtstrm crc32 cpuid",
+    "CPU implementer": "0x41",
+    "CPU part": "0xd03",
+    "Revision": "902120",
+    "Model": "Raspberry Pi Zero 2 W Rev 1.0"
+  },
+  "online_cpus": "0-3",
+  "governor": "performance",
+  "freq_min_khz": "600000",
+  "freq_max_khz": "1000000",
+  "freq_cur_khz": "1000000",
+  "meminfo": {
+    "MemTotal": "425116 kB",
+    "MemAvailable": "242596 kB",
+    "SwapTotal": "2522104 kB"
+  },
+  "swaps": "Filename\t\t\t\tType\t\tSize\t\tUsed\t\tPriority\n/swapfile                               file\t\t2097148\t\t0\t\t10\n/dev/zram0                              partition\t424956\t\t21700\t\t100",
+  "firmware": [
+    "May 21 2026 11:21:57 ",
+    "Copyright (c) 2012 Broadcom",
+    "version 288930ab4712b99596f32732664aaaeb881ef1e0 (clean) (release) (start)"
+  ],
+  "throttled_at_end": "throttled=0x0",
+  "versions": {
+    "liboqs": "0.16.0",
+    "liboqs_python": "0.16.1-dev"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "device": "esp32s3",
+  "board": "ESP32-S3-N16R8",
+  "exported_utc": "2026-10-21T10:58:28+00:00",
+  "protocol": {
+    "max_trials": 1000,
+    "min_trials": 10,
+    "cap_seconds_per_operation": 60,
+    "warmup": "one untimed call (the stack-measurement call) before timing",
+    "message_bytes": 130,
+    "rng": "seeded xoshiro256** (no entropy source in the timings)",
+    "statistics": "median with distribution-free 95% CI (order statistics), as in benchmarks/pi-linux/stats_util.py",
+    "comment": "same protocol as the Pi benchmarks (benchmarks/pi-linux)"
+  },
+  "self_tests": [
+    "internal,ML-KEM,ML-KEM-768,kem-roundtrip,ok",
+    "internal,ML-DSA,ML-DSA-65,sign-verify,ok",
+    "internal,Falcon,Falcon-512,sign-verify,ok",
+    "internal,SLH-DSA,SPHINCS+-SHA2-128f-simple,sign-verify,ok",
+    "internal,ECDH,X25519,ecdh-agree,ok",
+    "internal,ECDSA,ECDSA-P256,ecdsa-sign-verify,ok",
+    "psram,ML-KEM,ML-KEM-768,kem-roundtrip,ok",
+    "psram,ML-DSA,ML-DSA-65,sign-verify,ok",
+    "psram,Falcon,Falcon-512,sign-verify,ok",
+    "psram,SLH-DSA,SPHINCS+-SHA2-128f-simple,sign-verify,ok",
+    "psram,ECDH,X25519,ecdh-agree,ok",
+    "psram,ECDSA,ECDSA-P256,ecdsa-sign-verify,ok"
+  ],
+  "samples_lost_on_serial_link": [],
+  "signature_bytes_observed": {
+    "internal/ML-DSA-65": 3309,
+    "internal/Falcon-512": 652,
+    "internal/SPHINCS+-SHA2-128f-simple": 17088,
+    "internal/ECDSA-P256": 64,
+    "psram/ML-DSA-65": 3309,
+    "psram/Falcon-512": 652,
+    "psram/SPHINCS+-SHA2-128f-simple": 17088,
+    "psram/ECDSA-P256": 64
+  },
+  "source_logs": [
+    {
+      "file": "esp32s3_long.log",
+      "sha256": "f99bf3890628d7245c6cdd9d4af6aff3b190d27ce5595c3d97559e8ba1f0f720",
+      "used_for": "all rows (long run, Pi protocol, single log)",
+      "boots_in_log": 1,
+      "log_last_modified_utc": "2026-10-21T09:09:50+00:00",
+      "meta_lines": {
+        "chip": "ESP32-S3-N16R8",
+        "idf": "v6.1",
+        "cpu_hz": "240000000",
+        "free_internal": "386915",
+        "free_psram": "8386156",
+        "msg_len": "130",
+        "stack_size": "163840",
+        "placement": "internal"
+      }
+    }
+  ],
+  "core": "Xtensa LX7 (dual core; benchmark pinned to core 1 under FreeRTOS)",
+  "clock_hz": 240000000,
+  "ram": "512 KiB SRAM + 8 MiB octal PSRAM; flash 16 MiB",
+  "timer": "CPU cycle counter (CCOUNT), converted to us at 240 MHz",
+  "placements": "internal = task stack and buffers in internal SRAM; psram = in external PSRAM",
+  "toolchain": "xtensa-esp32s3-elf-gcc crosstool-NG esp-15.2.0_20251204 (GCC 15.2.0), -O2 (CONFIG_COMPILER_OPTIMIZATION_PERF)",
+  "sdk": "ESP-IDF v6.1",
+  "pqc_library": "PQClean 'clean' portable C, commit 0586a824fc0d49df0b6b6e9179d8d15d06d0974f",
+  "classical_library": "mbedTLS 4.1.0 bundled with ESP-IDF v6.1, PSA API (X25519, ECDSA P-256 randomized)",
+  "firmware_binary_sha256": null,
+  "source": "benchmarks/esp32-s3/main/main.c (benchmark path unchanged except the classical keygen now includes the public-key export)",
+  "stack": "160 KiB task stack",
+  "notes": [
+    "task watchdogs disabled; FreeRTOS tick interrupts remain (100 Hz) and perturb timing by <0.1 %",
+    "long run: replaces the first-pass logs as the source of truth"
+  ],
+  "temperature_clock_throttle": "not logged: fixed clock, no thermal throttling mechanism, bare-metal or near bare-metal timing loop"
+}

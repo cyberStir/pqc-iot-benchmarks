@@ -1,0 +1,48 @@
+{
+  "device": "pi4",
+  "finished_utc": "2026-10-15T11:15:10+00:00",
+  "args": {
+    "device": "pi4",
+    "trials": 1000,
+    "max_seconds": 60.0,
+    "out_dir": "/home/pi4_1/pqc/results_v3"
+  },
+  "hostname": "NKpi4",
+  "kernel": "6.18.50+rpt-rpi-v8",
+  "platform": "Linux-6.18.50+rpt-rpi-v8-aarch64-with-glibc2.41",
+  "machine": "aarch64",
+  "python": "3.13.5",
+  "os_release": [
+    "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"",
+    "NAME=\"Debian GNU/Linux\"",
+    "VERSION_ID=\"13\""
+  ],
+  "cpuinfo": {
+    "Features": "fp asimd evtstrm crc32 cpuid",
+    "CPU implementer": "0x41",
+    "CPU part": "0xd08",
+    "Revision": "c03115",
+    "Model": "Raspberry Pi 4 Model B Rev 1.5"
+  },
+  "online_cpus": "0-3",
+  "governor": "performance",
+  "freq_min_khz": "600000",
+  "freq_max_khz": "1800000",
+  "freq_cur_khz": "1800000",
+  "meminfo": {
+    "MemTotal": "3880712 kB",
+    "MemAvailable": "3447008 kB",
+    "SwapTotal": "2097148 kB"
+  },
+  "swaps": "Filename\t\t\t\tType\t\tSize\t\tUsed\t\tPriority\n/dev/zram0                              partition\t2097148\t\t0\t\t100",
+  "firmware": [
+    "May 21 2026 11:20:25 ",
+    "Copyright (c) 2012 Broadcom",
+    "version 288930ab4712b99596f32732664aaaeb881ef1e0 (clean) (release) (start)"
+  ],
+  "throttled_at_end": "throttled=0x0",
+  "versions": {
+    "cryptography": "50.0.2",
+    "openssl": "OpenSSL 3.5.7 9 Jun 2026"
+  }
+}

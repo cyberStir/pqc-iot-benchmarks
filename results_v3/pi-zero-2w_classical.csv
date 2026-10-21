@@ -1,0 +1,55 @@
+device,algorithm,parameter_set,operation,metric,value,unit,n_trials,notes,mean,sd,min,max,p5,p95,ci95_lo,ci95_hi
+pi-zero-2w,RSA,RSA-2048,keygen,time_us,709978.83,us,71,min=146735.1us max=2219958.4us sd=490565.0us,845929.93,490565.03,146735.07,2219958.42,236274.75,1731536.68,614598.15,888953.44
+pi-zero-2w,RSA,RSA-2048,sign,time_us,10759.67,us,1000,min=10742.1us max=14858.7us sd=680.8us,10894.84,680.83,10742.07,14858.70,10745.30,10955.56,10759.00,10760.30
+pi-zero-2w,RSA,RSA-2048,verify,time_us,408.33,us,1000,min=406.4us max=606.5us sd=10.2us,411.05,10.20,406.41,606.51,407.40,426.67,408.28,408.39
+pi-zero-2w,RSA,RSA-2048,encaps,time_us,389.48,us,1000,min=387.9us max=610.6us sd=11.8us,392.12,11.85,387.87,610.63,388.49,406.82,389.43,389.53
+pi-zero-2w,RSA,RSA-2048,decaps,time_us,10731.70,us,1000,min=10711.2us max=14794.0us sd=682.5us,10860.29,682.46,10711.18,14793.96,10718.58,10832.69,10731.39,10732.23
+pi-zero-2w,RSA,RSA-2048,public_key,size_bytes,294,bytes,1,DER SubjectPublicKeyInfo,,,,,,,,
+pi-zero-2w,RSA,RSA-2048,secret_key,size_bytes,1218,bytes,1,DER PKCS#8,,,,,,,,
+pi-zero-2w,RSA,RSA-2048,signature,size_bytes,256,bytes,1,,,,,,,,,
+pi-zero-2w,RSA,RSA-2048,ciphertext,size_bytes,256,bytes,1,,,,,,,,,
+pi-zero-2w,RSA,RSA-3072,keygen,time_us,2528514.44,us,20,min=840373.3us max=9124015.3us sd=2250122.2us,3235814.36,2250122.19,840373.27,9124015.35,840373.27,6936017.11,1596064.01,4361864.08
+pi-zero-2w,RSA,RSA-3072,sign,time_us,32648.93,us,1000,min=32586.1us max=40787.2us sd=1364.1us,32919.67,1364.06,32586.14,40787.16,32620.93,32974.00,32646.56,32650.88
+pi-zero-2w,RSA,RSA-3072,verify,time_us,753.08,us,1000,min=750.9us max=985.6us sd=14.8us,757.83,14.85,750.94,985.63,751.93,772.29,752.97,753.23
+pi-zero-2w,RSA,RSA-3072,encaps,time_us,736.10,us,1000,min=734.1us max=935.3us sd=15.2us,741.29,15.22,734.07,935.26,734.95,757.24,735.99,736.30
+pi-zero-2w,RSA,RSA-3072,decaps,time_us,32625.33,us,1000,min=32566.5us max=41081.1us sd=1363.8us,32887.92,1363.78,32566.50,41081.11,32582.33,32920.93,32623.48,32626.71
+pi-zero-2w,RSA,RSA-3072,public_key,size_bytes,422,bytes,1,DER SubjectPublicKeyInfo,,,,,,,,
+pi-zero-2w,RSA,RSA-3072,secret_key,size_bytes,1792,bytes,1,DER PKCS#8,,,,,,,,
+pi-zero-2w,RSA,RSA-3072,signature,size_bytes,384,bytes,1,,,,,,,,,
+pi-zero-2w,RSA,RSA-3072,ciphertext,size_bytes,384,bytes,1,,,,,,,,,
+pi-zero-2w,ECDSA,ECDSA-P256,keygen,time_us,187.66,us,1000,min=185.9us max=424.3us sd=9.4us,189.16,9.39,185.89,424.27,186.72,195.73,187.66,187.71
+pi-zero-2w,ECDSA,ECDSA-P256,sign,time_us,290.11,us,1000,min=287.7us max=575.8us sd=18.9us,294.72,18.89,287.66,575.84,288.70,320.37,290.00,290.26
+pi-zero-2w,ECDSA,ECDSA-P256,verify,time_us,756.25,us,1000,min=754.0us max=1007.9us sd=16.2us,762.01,16.19,754.01,1007.87,754.79,781.46,756.10,756.46
+pi-zero-2w,ECDSA,ECDSA-P256,public_key,size_bytes,65,bytes,1,uncompressed point,,,,,,,,
+pi-zero-2w,ECDSA,ECDSA-P256,secret_key,size_bytes,32,bytes,1,raw scalar,,,,,,,,
+pi-zero-2w,ECDSA,ECDSA-P256,signature,size_bytes,72,bytes,1,"DER, max over 50 sigs (variable length)",,,,,,,,
+pi-zero-2w,ECDSA,ECDSA-P384,keygen,time_us,1259.98,us,1000,min=1257.2us max=1451.2us sd=14.6us,1266.36,14.65,1257.19,1451.20,1257.97,1281.31,1259.85,1260.11
+pi-zero-2w,ECDSA,ECDSA-P384,sign,time_us,1864.41,us,1000,min=1858.5us max=2176.2us sd=29.2us,1873.95,29.19,1858.55,2176.15,1860.06,1888.29,1862.66,1876.05
+pi-zero-2w,ECDSA,ECDSA-P384,verify,time_us,3839.70,us,1000,min=3821.6us max=4115.0us sd=21.9us,3843.51,21.85,3821.57,4115.01,3837.77,3853.14,3839.59,3839.75
+pi-zero-2w,ECDSA,ECDSA-P384,public_key,size_bytes,97,bytes,1,uncompressed point,,,,,,,,
+pi-zero-2w,ECDSA,ECDSA-P384,secret_key,size_bytes,48,bytes,1,raw scalar,,,,,,,,
+pi-zero-2w,ECDSA,ECDSA-P384,signature,size_bytes,104,bytes,1,"DER, max over 50 sigs (variable length)",,,,,,,,
+pi-zero-2w,EdDSA,Ed25519,keygen,time_us,217.74,us,1000,min=216.5us max=398.6us sd=11.3us,219.79,11.33,216.51,398.65,216.98,233.80,217.66,217.81
+pi-zero-2w,EdDSA,Ed25519,sign,time_us,214.22,us,1000,min=213.1us max=329.6us sd=6.9us,215.73,6.93,213.07,329.58,213.44,230.57,214.17,214.22
+pi-zero-2w,EdDSA,Ed25519,verify,time_us,567.84,us,1000,min=566.8us max=724.5us sd=9.7us,570.95,9.75,566.83,724.53,567.24,584.17,567.81,567.92
+pi-zero-2w,EdDSA,Ed25519,public_key,size_bytes,32,bytes,1,,,,,,,,,
+pi-zero-2w,EdDSA,Ed25519,secret_key,size_bytes,32,bytes,1,raw seed,,,,,,,,
+pi-zero-2w,EdDSA,Ed25519,signature,size_bytes,64,bytes,1,,,,,,,,,
+pi-zero-2w,ECDH,ECDH-P256,keygen,time_us,187.76,us,1000,min=185.9us max=424.9us sd=10.7us,189.42,10.66,185.88,424.90,186.77,196.93,187.71,187.76
+pi-zero-2w,ECDH,ECDH-P256,encaps,time_us,814.38,us,1000,min=808.3us max=1118.5us sd=29.7us,823.87,29.66,808.34,1118.49,810.89,849.79,813.96,814.95
+pi-zero-2w,ECDH,ECDH-P256,decaps,time_us,561.93,us,1000,min=560.9us max=721.1us sd=9.5us,565.08,9.54,560.89,721.15,561.25,578.86,561.83,561.98
+pi-zero-2w,ECDH,ECDH-P256,public_key,size_bytes,65,bytes,1,uncompressed point,,,,,,,,
+pi-zero-2w,ECDH,ECDH-P256,secret_key,size_bytes,32,bytes,1,raw scalar,,,,,,,,
+pi-zero-2w,ECDH,ECDH-P256,ciphertext,size_bytes,65,bytes,1,= sender's ephemeral public key,,,,,,,,
+pi-zero-2w,ECDH,ECDH-P384,keygen,time_us,1259.59,us,1000,min=1256.0us max=1519.4us sd=15.2us,1266.10,15.17,1256.05,1519.43,1257.66,1282.30,1259.43,1259.74
+pi-zero-2w,ECDH,ECDH-P384,encaps,time_us,4095.17,us,1000,min=4089.0us max=4497.6us sd=23.5us,4099.84,23.46,4088.97,4497.56,4092.09,4116.78,4095.01,4095.38
+pi-zero-2w,ECDH,ECDH-P384,decaps,time_us,2622.20,us,1000,min=2606.5us max=2821.9us sd=15.2us,2619.71,15.16,2606.47,2821.93,2607.04,2631.20,2622.09,2622.30
+pi-zero-2w,ECDH,ECDH-P384,public_key,size_bytes,97,bytes,1,uncompressed point,,,,,,,,
+pi-zero-2w,ECDH,ECDH-P384,secret_key,size_bytes,48,bytes,1,raw scalar,,,,,,,,
+pi-zero-2w,ECDH,ECDH-P384,ciphertext,size_bytes,97,bytes,1,= sender's ephemeral public key,,,,,,,,
+pi-zero-2w,ECDH,X25519,keygen,time_us,216.25,us,1000,min=215.0us max=353.0us sd=7.7us,217.67,7.73,215.00,352.97,215.52,231.56,216.20,216.25
+pi-zero-2w,ECDH,X25519,encaps,time_us,739.38,us,1000,min=737.7us max=952.9us sd=16.1us,744.48,16.08,737.71,952.92,738.23,759.85,739.27,739.48
+pi-zero-2w,ECDH,X25519,decaps,time_us,520.26,us,1000,min=519.7us max=586.7us sd=6.2us,522.63,6.18,519.74,586.67,519.95,533.96,520.26,520.31
+pi-zero-2w,ECDH,X25519,public_key,size_bytes,32,bytes,1,,,,,,,,,
+pi-zero-2w,ECDH,X25519,secret_key,size_bytes,32,bytes,1,,,,,,,,,
+pi-zero-2w,ECDH,X25519,ciphertext,size_bytes,32,bytes,1,= sender's ephemeral public key,,,,,,,,

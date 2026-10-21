@@ -1,0 +1,6 @@
+algorithm,code_bytes,const_data_bytes,ram_bytes,hash_flash_bytes,hash_ram_bytes,total_flash_bytes,total_static_ram_bytes
+ML-KEM-768,4026,0,0,5904,0,9930,0
+ML-DSA-65,6886,0,0,5904,0,12790,0
+Falcon-512,60312,0,0,5904,0,66216,0
+SPHINCS+-SHA2-128f-simple,3724,0,0,7726,0,11450,0
+mbedTLS(X25519+ECDSA-P256),23490,0,28,0,0,23490,28

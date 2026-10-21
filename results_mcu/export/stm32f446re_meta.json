@@ -1,0 +1,64 @@
+{
+  "device": "stm32f446re",
+  "board": "STM32F446RE (Nucleo-F446RE)",
+  "exported_utc": "2026-10-21T10:58:28+00:00",
+  "protocol": {
+    "max_trials": 1000,
+    "min_trials": 10,
+    "cap_seconds_per_operation": 60,
+    "warmup": "one untimed call (the stack-measurement call) before timing",
+    "message_bytes": 130,
+    "rng": "seeded xoshiro256** (no entropy source in the timings)",
+    "statistics": "median with distribution-free 95% CI (order statistics), as in benchmarks/pi-linux/stats_util.py",
+    "comment": "same protocol as the Pi benchmarks (benchmarks/pi-linux)"
+  },
+  "self_tests": [
+    "sram,ML-KEM,ML-KEM-768,kem-roundtrip,ok",
+    "sram,ML-DSA,ML-DSA-65,sign-verify,ok",
+    "sram,Falcon,Falcon-512,sign-verify,ok",
+    "sram,SLH-DSA,SPHINCS+-SHA2-128f-simple,sign-verify,ok",
+    "sram,ECDH,X25519,ecdh-agree,ok",
+    "sram,ECDSA,ECDSA-P256,ecdsa-sign-verify,ok"
+  ],
+  "samples_lost_on_serial_link": [],
+  "signature_bytes_observed": {
+    "sram/ML-DSA-65": 3309,
+    "sram/Falcon-512": 656,
+    "sram/SPHINCS+-SHA2-128f-simple": 17088,
+    "sram/ECDSA-P256": 70
+  },
+  "source_logs": [
+    {
+      "file": "stm32_long.log",
+      "sha256": "3fadb29338c5a1b11b64cb39e51b8b5479ec27fdf78f38451485e9a34dc133bb",
+      "used_for": "all rows (long run, Pi protocol, single log)",
+      "boots_in_log": 1,
+      "log_last_modified_utc": "2026-10-21T08:50:54+00:00",
+      "meta_lines": {
+        "chip": "STM32F446RE-Nucleo",
+        "clock_src": "hse",
+        "cpu_hz": "180000000",
+        "msg_len": "130",
+        "stack_size": "86016",
+        "placement": "sram"
+      }
+    }
+  ],
+  "core": "Cortex-M4F",
+  "clock_hz": 180000000,
+  "clock_source": "PLL from the ST-Link 8 MHz MCO (HSE bypass), over-drive on",
+  "ram": "128 KiB SRAM; flash 512 KiB (ART accelerator and prefetch on, 5 wait states)",
+  "timer": "DWT cycle counter, converted to us at 180 MHz; no interrupts enabled",
+  "placements": "sram only",
+  "toolchain": "Arm GNU Toolchain 14.3.Rel1 (GCC 14.3.1), -O2, -mcpu=cortex-m4 -mfloat-abi=hard -mfpu=fpv4-sp-d16",
+  "sdk": "bare metal, no HAL (registers written directly), newlib-nano",
+  "pqc_library": "PQClean 'clean' portable C, commit 0586a824fc0d49df0b6b6e9179d8d15d06d0974f",
+  "classical_library": "mbedTLS 3.6.6 (pico-sdk lib/mbedtls submodule 0bebf8b8c7f07abe3571ded48a11aa907a1ffb20), 10 KiB static arena, ECDSA randomized",
+  "firmware_binary_sha256": null,
+  "source": "benchmarks/stm32/src/main.c, linker.ld, startup.c",
+  "stack": "84 KiB static stack placed at the bottom of SRAM (overflow faults)",
+  "notes": [
+    "long run: replaces the first-pass logs as the source of truth"
+  ],
+  "temperature_clock_throttle": "not logged: fixed clock, no thermal throttling mechanism, bare-metal or near bare-metal timing loop"
+}

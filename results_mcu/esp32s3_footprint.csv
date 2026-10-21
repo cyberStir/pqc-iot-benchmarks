@@ -1,0 +1,5 @@
+algorithm,code_bytes,const_data_bytes,ram_bytes,hash_flash_bytes,hash_ram_bytes,total_flash_bytes,total_static_ram_bytes
+ML-KEM-768,3281,256,0,8431,0,11968,0
+ML-DSA-65,5661,1024,0,8431,0,15116,0
+Falcon-512,32964,29868,0,8431,0,71263,0
+SPHINCS+-SHA2-128f-simple,3616,0,0,12243,0,15859,0

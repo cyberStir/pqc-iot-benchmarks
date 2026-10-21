@@ -1,0 +1,66 @@
+{
+  "device": "pico",
+  "board": "Raspberry Pi Pico WH (RP2040)",
+  "exported_utc": "2026-10-21T10:58:28+00:00",
+  "protocol": {
+    "max_trials": 1000,
+    "min_trials": 10,
+    "cap_seconds_per_operation": 60,
+    "warmup": "one untimed call (the stack-measurement call) before timing",
+    "message_bytes": 130,
+    "rng": "seeded xoshiro256** (no entropy source in the timings)",
+    "statistics": "median with distribution-free 95% CI (order statistics), as in benchmarks/pi-linux/stats_util.py",
+    "comment": "same protocol as the Pi benchmarks (benchmarks/pi-linux)"
+  },
+  "self_tests": [
+    "sram,ML-KEM,ML-KEM-768,kem-roundtrip,ok",
+    "sram,ML-DSA,ML-DSA-65,sign-verify,ok",
+    "sram,Falcon,Falcon-512,sign-verify,ok",
+    "sram,SLH-DSA,SPHINCS+-SHA2-128f-simple,sign-verify,ok",
+    "sram,ECDH,X25519,ecdh-agree,ok",
+    "sram,ECDSA,ECDSA-P256,ecdsa-sign-verify,ok"
+  ],
+  "samples_lost_on_serial_link": [
+    "sram/ML-KEM-768/decaps: device reported 1000, log has 998"
+  ],
+  "signature_bytes_observed": {
+    "sram/ML-DSA-65": 3309,
+    "sram/Falcon-512": 657,
+    "sram/SPHINCS+-SHA2-128f-simple": 17088,
+    "sram/ECDSA-P256": 71
+  },
+  "source_logs": [
+    {
+      "file": "pico_long.log",
+      "sha256": "33613276235f8fe768d9b8bf8c0924931edf32efd5c7c8d1e6484f0a861713c9",
+      "used_for": "all rows (long run, Pi protocol, single log)",
+      "boots_in_log": 1,
+      "log_last_modified_utc": "2026-10-21T08:59:55+00:00",
+      "meta_lines": {
+        "chip": "RP2040-Pico-WH",
+        "sdk": "2.3.1",
+        "cpu_hz": "133000000",
+        "msg_len": "130",
+        "stack_size": "131072",
+        "placement": "sram"
+      }
+    }
+  ],
+  "core": "Cortex-M0+ (core 0 only)",
+  "clock_hz": 133000000,
+  "clock_source": "PLL, set_sys_clock_khz(133000)",
+  "ram": "264 KiB SRAM; 2 MiB flash, code executes from flash through the XIP cache",
+  "timer": "RP2040 1 MHz hardware timer (time_us_64); samples are microseconds",
+  "placements": "sram only",
+  "toolchain": "Arm GNU Toolchain 14.3.Rel1 (GCC 14.3.1), -O2 (Release), built without picotool, UF2 made by bin2uf2.py",
+  "sdk": "Pico SDK 2.3.1 (commit 079c6f39023649b154152db30f1d781e884879bc), board pico_w, USB CDC stdio",
+  "pqc_library": "PQClean 'clean' portable C, commit 0586a824fc0d49df0b6b6e9179d8d15d06d0974f",
+  "classical_library": "mbedTLS 3.6.6 (pico-sdk lib/mbedtls submodule), ECP_FIXED_POINT_OPTIM=1, ECDSA randomized",
+  "firmware_binary_sha256": null,
+  "source": "benchmarks/pico/src/main.c",
+  "stack": "128 KiB static stack",
+  "notes": [
+    "long run: replaces the first-pass logs as the source of truth"
+  ],
+  "temperature_clock_throttle": "not logged: fixed clock, no thermal throttling mechanism, bare-metal or near bare-metal timing loop"
+}

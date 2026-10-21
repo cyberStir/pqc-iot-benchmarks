@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the paper."
+title: "PQC benchmarks for resource-constrained IoT devices"
+type: software
+authors:
+  - family-names: Biswas
+    given-names: Subham
+    email: subham.biswas200@gmail.com
+    affiliation: "MTech-CFIS, NIELIT Kohima, India"
+  - family-names: Netam
+    given-names: Ganendra Kumar
+    affiliation: "MTech-CFIS, NIELIT Kohima, India"
+  - family-names: Lohe
+    given-names: Atoshe
+    affiliation: "Cyber Forensic, NIELIT Kohima, India"
+  - family-names: Wahengbam
+    given-names: Monita
+    affiliation: "Scientist-D, NIELIT Kohima, India"
+preferred-citation:
+  type: article
+  title: "Post-Quantum Cryptography for Resource-Constrained IoT: A Survey and Cross-Platform Benchmark of NIST-Standardized Algorithms"
+  authors:
+    - family-names: Biswas
+      given-names: Subham
+    - family-names: Netam
+      given-names: Ganendra Kumar
+    - family-names: Lohe
+      given-names: Atoshe
+    - family-names: Wahengbam
+      given-names: Monita
+  notes: "Submitted to NICEDT 2027; add the final reference and DOI after publication."

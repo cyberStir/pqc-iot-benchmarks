@@ -2,7 +2,7 @@
 
 Code, raw measurements and analysis scripts for the paper *Post-Quantum Cryptography for
 Resource-Constrained IoT: A Survey and Cross-Platform Benchmark of NIST-Standardized Algorithms*
-(Biswas, Netam, Lohe, Wahengbam; NIELIT Kohima).
+(Biswas, Netam, Lohe, Wahengbam, Lanuwabang; NIELIT Deemed University, Kohima).
 
 The benchmark measures ML-KEM, ML-DSA, Falcon (FN-DSA) and SLH-DSA, with a classical RSA and
 elliptic-curve baseline, on five devices:

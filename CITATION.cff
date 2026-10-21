@@ -6,16 +6,23 @@ authors:
   - family-names: Biswas
     given-names: Subham
     email: subham.biswas200@gmail.com
-    affiliation: "M.Tech in Cyber Forensics and Information Security, NIELIT Kohima, India"
+    affiliation: "NIELIT Deemed University, Kohima, Nagaland, India"
   - family-names: Netam
     given-names: Ganendra Kumar
-    affiliation: "M.Tech in Cyber Forensics and Information Security, NIELIT Kohima, India"
+    email: ganendrakumarnetam07@gmail.com
+    affiliation: "NIELIT Deemed University, Kohima, Nagaland, India"
   - family-names: Lohe
     given-names: Atoshe
-    affiliation: "Principal Forensic Analyst, Cyber Forensic, NIELIT Kohima, India"
+    email: cyber.khm@nielit.gov.in
+    affiliation: "NIELIT Deemed University, Kohima, Nagaland, India"
   - family-names: Wahengbam
     given-names: Monita
-    affiliation: "Scientist-D and Academic Dean, NIELIT Kohima, India"
+    email: monita@nielit.gov.in
+    affiliation: "NIELIT Deemed University, Kohima, Nagaland, India"
+  - family-names: Lanuwabang
+    given-names: L.
+    email: lanu@nielit.gov.in
+    affiliation: "NIELIT Deemed University, Kohima, Nagaland, India"
 preferred-citation:
   type: article
   title: "Post-Quantum Cryptography for Resource-Constrained IoT: A Survey and Cross-Platform Benchmark of NIST-Standardized Algorithms"
@@ -28,4 +35,6 @@ preferred-citation:
       given-names: Atoshe
     - family-names: Wahengbam
       given-names: Monita
+    - family-names: Lanuwabang
+      given-names: L.
   notes: "Submitted to NICEDT 2027; add the final reference and DOI after publication."

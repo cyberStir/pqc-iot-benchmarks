@@ -113,6 +113,10 @@ See `CITATION.cff`. A DOI and the final reference will be added after publicatio
 
 ## License
 
-The code, data and analysis scripts in this repository are released under the MIT License; see
-`LICENSE`. The third-party sources (PQClean, Pico SDK, mbedTLS), which the fetch scripts download
-and which are not part of this repository, keep their own licenses; see `THIRD_PARTY.md`.
+- **Code** (`benchmarks/`, `analysis/`, `scripts/`): MIT License, see `LICENSE`.
+- **Data** (`results_all/`, `results_v3/`, `results_mcu/`, `sizes.csv`): Creative Commons Attribution 4.0
+  International (CC BY 4.0), see `LICENSE-DATA`. If you use the data, please cite the paper (see
+  `CITATION.cff`) and link to this repository.
+
+The third-party sources (PQClean, Pico SDK, mbedTLS), which the fetch scripts download and which are
+not part of this repository, keep their own licenses; see `THIRD_PARTY.md`.

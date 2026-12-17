@@ -2,7 +2,9 @@ cff-version: 1.2.0
 message: "If you use this data or code, please cite the paper."
 title: "PQC benchmarks for resource-constrained IoT devices"
 type: software
-license: MIT
+license:
+  - MIT
+  - CC-BY-4.0
 authors:
   - family-names: Biswas
     given-names: Subham

@@ -113,5 +113,6 @@ See `CITATION.cff`. A DOI and the final reference will be added after publicatio
 
 ## License
 
-No license has been chosen yet; until one is added, please contact the authors before reusing the code or data. The third-party sources
-(PQClean, Pico SDK, mbedTLS) keep their own licenses; see `THIRD_PARTY.md`.
+The code, data and analysis scripts in this repository are released under the MIT License; see
+`LICENSE`. The third-party sources (PQClean, Pico SDK, mbedTLS), which the fetch scripts download
+and which are not part of this repository, keep their own licenses; see `THIRD_PARTY.md`.

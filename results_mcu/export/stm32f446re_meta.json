@@ -1,7 +1,7 @@
 {
   "device": "stm32f446re",
   "board": "STM32F446RE (Nucleo-F446RE)",
-  "exported_utc": "2026-10-21T10:58:28+00:00",
+  "exported_utc": "2026-10-21T09:10:21+00:00",
   "protocol": {
     "max_trials": 1000,
     "min_trials": 10,
@@ -54,7 +54,7 @@
   "sdk": "bare metal, no HAL (registers written directly), newlib-nano",
   "pqc_library": "PQClean 'clean' portable C, commit 0586a824fc0d49df0b6b6e9179d8d15d06d0974f",
   "classical_library": "mbedTLS 3.6.6 (pico-sdk lib/mbedtls submodule 0bebf8b8c7f07abe3571ded48a11aa907a1ffb20), 10 KiB static arena, ECDSA randomized",
-  "firmware_binary_sha256": null,
+  "firmware_binary_sha256": "eecb2abc17f2b8ccff53a073cb5065831801140b632cd397c543f3b5ef0721cd",
   "source": "benchmarks/stm32/src/main.c, linker.ld, startup.c",
   "stack": "84 KiB static stack placed at the bottom of SRAM (overflow faults)",
   "notes": [

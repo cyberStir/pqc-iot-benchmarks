@@ -1,7 +1,7 @@
 {
   "device": "pico",
   "board": "Raspberry Pi Pico WH (RP2040)",
-  "exported_utc": "2026-10-21T10:58:28+00:00",
+  "exported_utc": "2026-10-21T09:10:21+00:00",
   "protocol": {
     "max_trials": 1000,
     "min_trials": 10,
@@ -56,7 +56,7 @@
   "sdk": "Pico SDK 2.3.1 (commit 079c6f39023649b154152db30f1d781e884879bc), board pico_w, USB CDC stdio",
   "pqc_library": "PQClean 'clean' portable C, commit 0586a824fc0d49df0b6b6e9179d8d15d06d0974f",
   "classical_library": "mbedTLS 3.6.6 (pico-sdk lib/mbedtls submodule), ECP_FIXED_POINT_OPTIM=1, ECDSA randomized",
-  "firmware_binary_sha256": null,
+  "firmware_binary_sha256": "1b4c2c89e3c23809c70a0823a281f2974c5a9a157684339724c4d10891189ddf",
   "source": "benchmarks/pico/src/main.c",
   "stack": "128 KiB static stack",
   "notes": [

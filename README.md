@@ -113,5 +113,5 @@ See `CITATION.cff`. A DOI and the final reference will be added after publicatio
 
 ## License
 
-*To be added by the authors before the repository is made public.* The third-party sources
+No license has been chosen yet; until one is added, please contact the authors before reusing the code or data. The third-party sources
 (PQClean, Pico SDK, mbedTLS) keep their own licenses; see `THIRD_PARTY.md`.
